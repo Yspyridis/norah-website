@@ -41,6 +41,13 @@ const networkMembers: NetworkRecord[] = [
     consentToList: true,
   },
   {
+    name: "SLR Consulting",
+    category: "technology",
+    website: "https://www.slrconsulting.com",
+    logo: "/logos/network/slr.png",
+    consentToList: true,
+  },
+  {
     name: "Sorted Technologies",
     category: "technology",
     website: "https://www.sortedtech.io",

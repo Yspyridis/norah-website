@@ -13,7 +13,7 @@ export type NetworkCategory = "operators" | "technology" | "industry" | "public-
 type NetworkRecord = {
   name: string;
   category: NetworkCategory;
-  website: string;
+  website?: string; // omit to show the logo without a link
   logo: string;
   consentToList: boolean;
 };
@@ -62,6 +62,12 @@ const networkMembers: NetworkRecord[] = [
     consentToList: true,
   },
   {
+    name: "Wire Waste",
+    category: "technology",
+    logo: "/logos/network/wirewaste.png",
+    consentToList: true,
+  },
+  {
     name: "Zoritex",
     category: "technology",
     website: "https://www.zoritex.com",
@@ -87,7 +93,7 @@ const categoryTitles: Record<NetworkCategory, string> = {
 
 const categoryOrder: NetworkCategory[] = ["operators", "technology", "industry", "public-sector", "research"];
 
-export type NetworkMemberView = { name: string; category: NetworkCategory; website: string; logo: string };
+export type NetworkMemberView = { name: string; category: NetworkCategory; website?: string; logo: string };
 export type NetworkCategoryView = { slug: NetworkCategory; title: string; count: number };
 
 export function getNetwork(): { members: NetworkMemberView[]; categories: NetworkCategoryView[] } {

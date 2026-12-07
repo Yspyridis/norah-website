@@ -549,6 +549,9 @@ section {
   .network-tile:hover .network-tile-arrow, .network-tile:focus-visible .network-tile-arrow {
     background: var(--norah-brand); color: var(--norah-teal); box-shadow: none; transform: translate(2px, -2px);
   }
+  /* No website: reveal the logo's colour, but don't lift like a link. */
+  .network-tile-static:hover { transform: none; box-shadow: inset 0 0 0 1px var(--norah-border-strong); }
+  .network-tile-static:hover::after { transform: scaleX(0); }
 }
 @media (prefers-reduced-motion: reduce) {
   .network-tile-wrap { animation: none; }

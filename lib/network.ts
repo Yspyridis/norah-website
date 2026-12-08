@@ -34,6 +34,12 @@ const networkMembers: NetworkRecord[] = [
     consentToList: true,
   },
   {
+    name: "Ravasec",
+    category: "technology",
+    logo: "/logos/network/ravasec.png",
+    consentToList: true,
+  },
+  {
     name: "Recycleye",
     category: "technology",
     website: "https://recycleye.com",

@@ -71,6 +71,7 @@ const networkMembers: NetworkRecord[] = [
   {
     name: "Wire Waste",
     category: "technology",
+    website: "https://wirewaste.net",
     logo: "/logos/network/wirewaste.png",
     consentToList: true,
   },

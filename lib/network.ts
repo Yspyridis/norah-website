@@ -36,6 +36,7 @@ const networkMembers: NetworkRecord[] = [
   {
     name: "Ravasec",
     category: "technology",
+    website: "https://www.ravasec.com",
     logo: "/logos/network/ravasec.png",
     consentToList: true,
   },

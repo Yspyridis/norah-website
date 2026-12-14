@@ -103,6 +103,10 @@ body {
   color: var(--norah-teal);
   font-weight: 700;
 }
+/* Headings inside a white card stay dark, like the card's other text. */
+.band-tint .glass-card h2 {
+  color: var(--norah-ink);
+}
 /* Pathway cards keep a solid white surface inside the blue .band-tint
    section, so their text must stay blue-on-white, not inherit the
    white-on-blue re-point above. */

@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/page-header";
 import { Container } from "@/components/container";
+import { getNewsPosts } from "@/lib/news";
+import { withBasePath } from "@/lib/base-path";
 
 export const metadata: Metadata = {
   title: "News",
@@ -10,9 +12,7 @@ export const metadata: Metadata = {
 
 const dateFormatter = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
-// No news has been published yet. When the first post is ready, add it here
-// (id, slug, title, excerpt, publishedDate) — there's no live CMS anymore.
-const posts: { id: string; slug: string; title: string; excerpt: string; publishedDate: string }[] = [];
+const posts = getNewsPosts();
 
 export default function NewsPage() {
   return (
@@ -20,7 +20,7 @@ export default function NewsPage() {
       <PageHeader
         eyebrow="News"
         title="Updates from the hub"
-        lead="Milestones, deployment stories and press releases will be posted here as the programme progresses."
+        lead="General news, milestones, deployment stories and press releases will be posted here as the programme progresses."
       />
 
       <section className="band-tint">
@@ -39,12 +39,26 @@ export default function NewsPage() {
           ) : (
             <div className="grid gap-4">
               {posts.map((post) => (
-                <Link key={post.id} href={`/news/${post.slug}`} className="glass-card block p-6">
-                  <p className="text-[0.82rem] font-medium" style={{ color: "var(--norah-primary)" }}>
-                    {dateFormatter.format(new Date(post.publishedDate))}
-                  </p>
-                  <h2 className="mt-1.5 text-[1.2rem]">{post.title}</h2>
-                  <p className="mt-2 text-[0.95rem] leading-relaxed text-[var(--norah-text-subtle)]">{post.excerpt}</p>
+                <Link
+                  key={post.slug}
+                  href={`/news/${post.slug}`}
+                  className={`glass-card grid gap-5 p-6 sm:items-center ${post.image ? "sm:grid-cols-[220px_1fr]" : ""}`}
+                >
+                  {post.image && (
+                    <img
+                      src={withBasePath(post.image.src)}
+                      alt={post.image.alt}
+                      loading="lazy"
+                      className="aspect-[4/3] w-full rounded-[12px] object-cover"
+                    />
+                  )}
+                  <div>
+                    <p className="text-[0.82rem] font-medium" style={{ color: "var(--norah-primary)" }}>
+                      {dateFormatter.format(new Date(post.date))}
+                    </p>
+                    <h2 className="mt-1.5 text-[1.2rem]">{post.title}</h2>
+                    <p className="mt-2 text-[0.95rem] leading-relaxed text-[var(--norah-text-subtle)]">{post.excerpt}</p>
+                  </div>
                 </Link>
               ))}
             </div>

@@ -48,7 +48,7 @@ const partners: PartnerRecord[] = [
     group: "delivery",
     order: 2,
     description: "Leading textile recycler. Its operational robotics facility enables final testing within live, contaminated waste streams.",
-    logo: "/logos/kapdaa.jpg",
+    logo: "/logos/kapdaa.png",
   },
   {
     name: "Royal Borough of Kingston upon Thames",

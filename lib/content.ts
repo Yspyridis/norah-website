@@ -210,6 +210,9 @@ export const navLinks = [
   { href: "/aims-objectives", label: "Aims & Objectives" },
   { href: "/partners", label: "Partners" },
   { href: "/network", label: "Network" },
-  { href: "/outcomes", label: "Outcomes" },
+  // Outcomes page hidden 14 Dec 2026: only targets, no results yet. The page is kept in
+  // app/(frontend)/_outcomes-hidden (Next.js doesn't route "_" folders). To restore it, rename
+  // the folder back to "outcomes" and uncomment this line. See README "Hidden pages".
+  // { href: "/outcomes", label: "Outcomes" },
   { href: "/news", label: "News" },
 ];

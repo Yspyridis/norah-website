@@ -1,5 +1,13 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Hidden pages
+
+- **Outcomes** (hidden 14 Dec 2026). It only showed programme targets, with no measured results yet,
+  and repeated the home page figures. The page is kept in `app/(frontend)/_outcomes-hidden/`; Next.js
+  doesn't build folders starting with `_`. To bring it back once pilots report results: rename the
+  folder to `outcomes`, uncomment its line in `navLinks` in `lib/content.ts`, and reword the
+  "figures come from independent benchmarking" sentence (see the note at the top of the page).
+
 ## Getting Started
 
 First, run the development server:

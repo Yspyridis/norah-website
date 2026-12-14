@@ -1,3 +1,7 @@
+// HIDDEN (14 Dec 2026): this page is not built or linked while it shows targets only.
+// Before restoring, reword "These figures come from independent, vendor-neutral benchmarking":
+// they are programme targets from the funding proposal, not measured results. The proposal's
+// target is 40+ operational deployments; the site now says 40+ organisations supported.
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/page-header";
 import { Container } from "@/components/container";

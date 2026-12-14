@@ -23,7 +23,7 @@ export const hero = {
 };
 
 export const glanceStats = [
-  { value: "40+", label: "operational deployments by 2030" },
+  { value: "40+", label: "organisations supported towards live robotics" },
   { value: "150+", label: "organisations engaged across the sector" },
   { value: "<5%", label: "of UK waste facilities use robotics today" },
   { value: "3,500", label: "UK waste management facilities in scope" },
@@ -152,8 +152,8 @@ export const outcomeStats: Stat[] = [
   },
   {
     value: "40+",
-    label: "Operational deployments",
-    detail: "Robotics systems live in real waste and recycling facilities.",
+    label: "Adoption target",
+    detail: "Organisations supported on the path from assessment to live robotics in waste and recycling.",
   },
   {
     value: "20-30%",

@@ -8,7 +8,7 @@ import { outcomeStats, site } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Outcomes",
-  description: "NORAH's targets for organisations engaged, robotics deployments, and measured productivity and material recovery gains.",
+  description: "NORAH's targets for organisations engaged and supported, and measured productivity and material recovery gains.",
 };
 
 export default function OutcomesPage() {
@@ -31,7 +31,7 @@ export default function OutcomesPage() {
           <SectionHeading
             eyebrow="How targets are set"
             title="60 to 80 operators progressing, 30 to 40% converting to deployment"
-            lead="Direct funded support goes to 20 to 30 end-user organisations, progressing a subset through demonstration and integration, including multiple deployments per operator site, to deliver 40 or more operational robotics deployments."
+            lead="Direct funded support goes to 20 to 30 end-user organisations, progressing a subset through demonstration and integration, with a target of 40 or more organisations supported on the path from assessment to live robotics."
           />
           <p className="mt-6 max-w-3xl text-[0.95rem] leading-relaxed text-[var(--norah-text-subtle)]">
             Each deployment targets a 20 to 30% productivity uplift, a 5 to 15% improvement in material recovery,
